@@ -1,0 +1,1 @@
+### Functional and Technical Requirements of the user story - List of Events Info 
